@@ -34,3 +34,27 @@
     - fosskers@aur
   licenses:
     - GPL-3.0-or-later
+- repo: vaur
+  srcname: aura
+  binname: aura
+  visiblename: aura
+  version: 4.2.0
+  origversion: 4.2.0-1
+  status: unique
+  summary: A package manager for Arch Linux and its AUR
+  maintainers:
+    - fosskers@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: aura-git
+  binname: aura-git
+  visiblename: aura-git
+  version: 4.0.8.r0.g446c12e
+  origversion: 4.0.8.r0.g446c12e-1
+  status: rolling
+  summary: A package manager for Arch Linux and its AUR
+  maintainers:
+    - fosskers@aur
+  licenses:
+    - GPL-3.0-or-later
